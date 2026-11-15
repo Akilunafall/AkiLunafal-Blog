@@ -609,6 +609,13 @@ export const collectionsApiConfig: CollectionsApiConfig = {
 					icon: favicon("dinnerparty.cc/"),
 					enabled: true,
 				},
+				{
+					name: "喵玉殿",
+					url: "https://bbs.nyasama.com/forum.php",
+					description: "东方Project同人社区",
+					icon: favicon("bbs.nyasama.com/forum.php"),
+					enabled: true,
+				},
 			],
 		},
 	],
