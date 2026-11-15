@@ -602,6 +602,13 @@ export const collectionsApiConfig: CollectionsApiConfig = {
 					icon: favicon("touhouonline.com/"),
 					enabled: true,
 				},
+				{
+					name: "东方饭联",
+					url: "https://www.dinnerparty.cc/",
+					description: "饿饿饿，吃吃吃！",
+					icon: favicon("dinnerparty.cc/"),
+					enabled: true,
+				},
 			],
 		},
 	],
