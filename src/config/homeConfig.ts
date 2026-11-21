@@ -133,7 +133,7 @@ export const homeConfig: HomeConfig = {
 						},
 						{
 							speaker: "host",
-							text: "笨蛋主人最近在捣鼓Agent，不知道又要整啥活喵～",
+							text: "笨蛋主人最近都不理我，不知道又要整啥活喵～",
 						},
 						{ speaker: "host", text: "慢慢逛，角落里藏着不少彩蛋呢！" },
 					],
