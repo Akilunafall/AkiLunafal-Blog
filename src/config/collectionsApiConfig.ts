@@ -616,6 +616,13 @@ export const collectionsApiConfig: CollectionsApiConfig = {
 					icon: favicon("bbs.nyasama.com/forum.php"),
 					enabled: true,
 				},
+				{
+					name: "bunny rhyTHm",
+					url: "https://www.bunnyrhythm.com/",
+					description: "bunny rhyTHm社团官网",
+					icon: favicon("bunnyrhythm.com/"),
+					enabled: true,
+				},
 			],
 		},
 	],
