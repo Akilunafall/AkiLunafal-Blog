@@ -319,6 +319,20 @@ export const collectionsApiConfig: CollectionsApiConfig = {
 					icon: favicon("runoob.com"),
 					enabled: true,
 				},
+				{
+					name: "网格噪声动画生成器",
+					url: "https://grid-noise-animator.vercel.app/",
+					description: "娱乐工具，可以生成网格噪声动画",
+					icon: favicon("grid-noise-animator.vercel.app"),
+					enabled: true,
+				},
+				{
+					name: "gif工具",
+					url: "https://www.omnigif.com/zh",
+					description: "gif相关的工具网站",
+					icon: favicon("omnigif.com/zh"),
+					enabled: true,
+				},
 			],
 		},
 		{
