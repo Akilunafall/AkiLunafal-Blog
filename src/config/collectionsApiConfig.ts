@@ -333,6 +333,13 @@ export const collectionsApiConfig: CollectionsApiConfig = {
 					icon: favicon("omnigif.com/zh"),
 					enabled: true,
 				},
+				{
+					name: "设计有迹",
+					url: "https://frontend-design-handbook.pages.dev/#design-references",
+					description: "前端设计学习网站，作者主页https://github.com/returnSGD",
+					icon: favicon("frontend-design-handbook.pages.dev"),
+					enabled: true,
+				},
 			],
 		},
 		{
